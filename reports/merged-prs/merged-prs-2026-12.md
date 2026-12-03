@@ -6,6 +6,12 @@
 
 ## Branch: main
 
+### Include
+
+| PR | Merged | SHA | Title | Feature Flag | Beta | Release |
+|---|---|---|---|---|---|---|
+| [#11964](https://github.com/thunderbird/thunderbird-android/pull/11964) | 2026-12-02 | [bbd70b6](https://github.com/thunderbird/thunderbird-android/commit/bbd70b60f023ce05a4945986a31bea51208041a5) | feat(appeal): K-9 Donation Appeal Support | - | - | - |
+
 <details>
 <summary>Excluded</summary>
 
@@ -18,6 +24,10 @@
 | [#11990](https://github.com/thunderbird/thunderbird-android/pull/11990) | 2026-12-01 | [0ddf224](https://github.com/thunderbird/thunderbird-android/commit/0ddf2245c500a1db4cb5f65eebd02aedbcb5968f) | chore(deps): bump androidxCamera from 1.6.1 to 1.7.0 | - | - | - |
 | [#11991](https://github.com/thunderbird/thunderbird-android/pull/11991) | 2026-12-01 | [2b70fb2](https://github.com/thunderbird/thunderbird-android/commit/2b70fb237015a221f7b6ba5fb3eec53686c63b4d) | chore(deps): bump the actions-deps group across 1 directory with 5 updates | - | - | - |
 | [#11798](https://github.com/thunderbird/thunderbird-android/pull/11798) | 2026-12-01 | [81ac685](https://github.com/thunderbird/thunderbird-android/commit/81ac685ca000c5b30af70c048a195d273c8dcc7d) | chore(deps): bump androidx.swiperefreshlayout:swiperefreshlayout from 1.1.0 to 1.2.0 | - | - | - |
+| [#11985](https://github.com/thunderbird/thunderbird-android/pull/11985) | 2026-12-02 | [b1f1311](https://github.com/thunderbird/thunderbird-android/commit/b1f1311a5eff9cf2a1ba0d33b0ecc14c5eb76070) | refactor: Change the deprecated method to the new one (#11984) | - | - | - |
+| [#11952](https://github.com/thunderbird/thunderbird-android/pull/11952) | 2026-12-02 | [0af2618](https://github.com/thunderbird/thunderbird-android/commit/0af26184d08398c527943a2be3a6433c4d96a81c) | chore(quality): add Konsist rules for MVI UI conventions | - | - | - |
+| [#11995](https://github.com/thunderbird/thunderbird-android/pull/11995) | 2026-12-02 | [27ab54b](https://github.com/thunderbird/thunderbird-android/commit/27ab54b01bf1a07d6e36201b450b5d26afb5cf59) | chore(deps): bump androidGradlePlugin from 9.5.2 to 9.5.3 | - | - | - |
+| [#11950](https://github.com/thunderbird/thunderbird-android/pull/11950) | 2026-12-02 | [a58f69a](https://github.com/thunderbird/thunderbird-android/commit/a58f69a1f89b09007544c14d13f48177c2455ecc) | refactor: di module cleanup | - | - | - |
 
 </details>
 
