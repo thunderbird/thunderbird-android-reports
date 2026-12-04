@@ -11,6 +11,9 @@
 | PR | Merged | SHA | Title | Feature Flag | Beta | Release |
 |---|---|---|---|---|---|---|
 | [#11964](https://github.com/thunderbird/thunderbird-android/pull/11964) | 2026-12-02 | [bbd70b6](https://github.com/thunderbird/thunderbird-android/commit/bbd70b60f023ce05a4945986a31bea51208041a5) | feat(appeal): K-9 Donation Appeal Support | - | - | - |
+| [#11908](https://github.com/thunderbird/thunderbird-android/pull/11908) | 2026-12-03 | [763abe9](https://github.com/thunderbird/thunderbird-android/commit/763abe9127a87747b555f4ec41165533e1a843c6) | fix: handle missing notification channels | - | - | - |
+| [#11934](https://github.com/thunderbird/thunderbird-android/pull/11934) | 2026-12-03 | [8a85983](https://github.com/thunderbird/thunderbird-android/commit/8a85983aa78c34f475ecaf5157e3085419fd5cd8) | refactor(message-list): make the new-state message list cheaper to scroll and update | - | - | - |
+| [#11882](https://github.com/thunderbird/thunderbird-android/pull/11882) | 2026-12-03 | [4751dac](https://github.com/thunderbird/thunderbird-android/commit/4751dacb88394fa9a08934a40a6e66032efe9283) | fix(message-composer): consider signature when determining auto message format | - | - | - |
 
 <details>
 <summary>Excluded</summary>
