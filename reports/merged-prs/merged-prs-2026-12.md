@@ -14,6 +14,17 @@
 | [#11908](https://github.com/thunderbird/thunderbird-android/pull/11908) | 2026-12-03 | [763abe9](https://github.com/thunderbird/thunderbird-android/commit/763abe9127a87747b555f4ec41165533e1a843c6) | fix: handle missing notification channels | - | - | - |
 | [#11934](https://github.com/thunderbird/thunderbird-android/pull/11934) | 2026-12-03 | [8a85983](https://github.com/thunderbird/thunderbird-android/commit/8a85983aa78c34f475ecaf5157e3085419fd5cd8) | refactor(message-list): make the new-state message list cheaper to scroll and update | - | - | - |
 | [#11882](https://github.com/thunderbird/thunderbird-android/pull/11882) | 2026-12-03 | [4751dac](https://github.com/thunderbird/thunderbird-android/commit/4751dacb88394fa9a08934a40a6e66032efe9283) | fix(message-composer): consider signature when determining auto message format | - | - | - |
+| [#12027](https://github.com/thunderbird/thunderbird-android/pull/12027) | 2026-12-04 | [9b994e3](https://github.com/thunderbird/thunderbird-android/commit/9b994e30d7b598214e5f5a96880f61d7c18c2580) | fix(account-setup): reject empty account names | - | - | - |
+
+### Review
+
+| PR | Merged | SHA | Title | Feature Flag | Beta | Release |
+|---|---|---|---|---|---|---|
+| [#12026](https://github.com/thunderbird/thunderbird-android/pull/12026) | 2026-12-04 | [f654842](https://github.com/thunderbird/thunderbird-android/commit/f654842f5fe9626f04dcc551f3ef0c4c91902104) | refactor: Align fake implementations with interface naming conventions | - | - | - |
+| [#12024](https://github.com/thunderbird/thunderbird-android/pull/12024) | 2026-12-04 | [d296a64](https://github.com/thunderbird/thunderbird-android/commit/d296a6453c412dc07f45f0c0d413e2af66aa508f) | fix(message-view): prevent context menu crashes for very long URLs | - | - | - |
+| [#12025](https://github.com/thunderbird/thunderbird-android/pull/12025) | 2026-12-04 | [27ff0df](https://github.com/thunderbird/thunderbird-android/commit/27ff0df3aa48b4dfb7b30ad990b11da04d8e8993) | fix(message-view): avoid GPU layer when fading in the message body | - | - | - |
+| [#12020](https://github.com/thunderbird/thunderbird-android/pull/12020) | 2026-12-04 | [12b28e9](https://github.com/thunderbird/thunderbird-android/commit/12b28e9cf16281318f27569591117d11e00a3ed9) | fix(notification-settings): crash when account with blank name syncs settings | - | - | - |
+| [#12017](https://github.com/thunderbird/thunderbird-android/pull/12017) | 2026-12-04 | [8d07080](https://github.com/thunderbird/thunderbird-android/commit/8d0708070eec40b36b0dcbf60b9b3cc66d773608) | feat(build): enable R8 obfuscation for Play builds | - | - | - |
 
 <details>
 <summary>Excluded</summary>
@@ -31,12 +42,27 @@
 | [#11952](https://github.com/thunderbird/thunderbird-android/pull/11952) | 2026-12-02 | [0af2618](https://github.com/thunderbird/thunderbird-android/commit/0af26184d08398c527943a2be3a6433c4d96a81c) | chore(quality): add Konsist rules for MVI UI conventions | - | - | - |
 | [#11995](https://github.com/thunderbird/thunderbird-android/pull/11995) | 2026-12-02 | [27ab54b](https://github.com/thunderbird/thunderbird-android/commit/27ab54b01bf1a07d6e36201b450b5d26afb5cf59) | chore(deps): bump androidGradlePlugin from 9.5.2 to 9.5.3 | - | - | - |
 | [#11950](https://github.com/thunderbird/thunderbird-android/pull/11950) | 2026-12-02 | [a58f69a](https://github.com/thunderbird/thunderbird-android/commit/a58f69a1f89b09007544c14d13f48177c2455ecc) | refactor: di module cleanup | - | - | - |
+| [#12008](https://github.com/thunderbird/thunderbird-android/pull/12008) | 2026-12-04 | [24f8bca](https://github.com/thunderbird/thunderbird-android/commit/24f8bca07bd7e795cda1d9044487c19b083d9c9d) | refactor: remove legacy log - part 1 | - | - | - |
+| [#11993](https://github.com/thunderbird/thunderbird-android/pull/11993) | 2026-12-04 | [8b0b850](https://github.com/thunderbird/thunderbird-android/commit/8b0b8502179dd05f6281d4d5dc71de7e97f3c921) | chore(deps): bump com.diffplug.spotless from 8.11.0 to 8.12.0 | - | - | - |
 
 </details>
 
 ## Branch: beta
 
-_No merged PRs in this range._
+### Include
+
+| PR | Merged | SHA | Title | Feature Flag | Beta | Release |
+|---|---|---|---|---|---|---|
+| [#12022](https://github.com/thunderbird/thunderbird-android/pull/12022) | 2026-12-04 | [a86e31b](https://github.com/thunderbird/thunderbird-android/commit/a86e31b8af193ae2dffc55e5f94c0280aa4b3fac) | uplift(beta): feat(appeal): add 3rd donation appeal and k9 support | - | Not released yet | - |
+
+<details>
+<summary>Excluded</summary>
+
+| PR | Merged | SHA | Title | Feature Flag | Beta | Release |
+|---|---|---|---|---|---|---|
+| [#12030](https://github.com/thunderbird/thunderbird-android/pull/12030) | 2026-12-04 | [cc4eacb](https://github.com/thunderbird/thunderbird-android/commit/cc4eacb38c26f422d93633eddecb7d94f300eaf2) | feat(appeal): shortens the days for the appeal to 2, for beta branch … | - | Not released yet | - |
+
+</details>
 
 ## Branch: release
 
