@@ -15,6 +15,7 @@
 | [#11934](https://github.com/thunderbird/thunderbird-android/pull/11934) | 2026-12-03 | [8a85983](https://github.com/thunderbird/thunderbird-android/commit/8a85983aa78c34f475ecaf5157e3085419fd5cd8) | refactor(message-list): make the new-state message list cheaper to scroll and update | - | - | - |
 | [#11882](https://github.com/thunderbird/thunderbird-android/pull/11882) | 2026-12-03 | [4751dac](https://github.com/thunderbird/thunderbird-android/commit/4751dacb88394fa9a08934a40a6e66032efe9283) | fix(message-composer): consider signature when determining auto message format | - | - | - |
 | [#12027](https://github.com/thunderbird/thunderbird-android/pull/12027) | 2026-12-04 | [9b994e3](https://github.com/thunderbird/thunderbird-android/commit/9b994e30d7b598214e5f5a96880f61d7c18c2580) | fix(account-setup): reject empty account names | - | - | - |
+| [#12015](https://github.com/thunderbird/thunderbird-android/pull/12015) | 2026-12-07 | [152f695](https://github.com/thunderbird/thunderbird-android/commit/152f695c76189fa80d24a3fb3900b4bb8f3097c8) | refactor: Extract nested factory implementations into top-level classes | - | - | - |
 
 ### Review
 
@@ -44,6 +45,9 @@
 | [#11950](https://github.com/thunderbird/thunderbird-android/pull/11950) | 2026-12-02 | [a58f69a](https://github.com/thunderbird/thunderbird-android/commit/a58f69a1f89b09007544c14d13f48177c2455ecc) | refactor: di module cleanup | - | - | - |
 | [#12008](https://github.com/thunderbird/thunderbird-android/pull/12008) | 2026-12-04 | [24f8bca](https://github.com/thunderbird/thunderbird-android/commit/24f8bca07bd7e795cda1d9044487c19b083d9c9d) | refactor: remove legacy log - part 1 | - | - | - |
 | [#11993](https://github.com/thunderbird/thunderbird-android/pull/11993) | 2026-12-04 | [8b0b850](https://github.com/thunderbird/thunderbird-android/commit/8b0b8502179dd05f6281d4d5dc71de7e97f3c921) | chore(deps): bump com.diffplug.spotless from 8.11.0 to 8.12.0 | - | - | - |
+| [#12006](https://github.com/thunderbird/thunderbird-android/pull/12006) | 2026-12-07 | [1b8ffe3](https://github.com/thunderbird/thunderbird-android/commit/1b8ffe3babed5bf32ed1adb0b0f6fbdd57d8d96c) | fix: preserve Markdown symlinks during formatting | - | - | - |
+| [#12031](https://github.com/thunderbird/thunderbird-android/pull/12031) | 2026-12-07 | [1cf59e4](https://github.com/thunderbird/thunderbird-android/commit/1cf59e474c705fcebf4d479b55b6cbd75d897fc2) | chore(ci): harden pull_request_target workflows | - | - | - |
+| [#12043](https://github.com/thunderbird/thunderbird-android/pull/12043) | 2026-12-07 | [7741722](https://github.com/thunderbird/thunderbird-android/commit/774172224ae5221200365376c06158129d7560e7) | docs: fix broken ktlint docs link | - | - | - |
 
 </details>
 
@@ -53,14 +57,17 @@
 
 | PR | Merged | SHA | Title | Feature Flag | Beta | Release |
 |---|---|---|---|---|---|---|
-| [#12022](https://github.com/thunderbird/thunderbird-android/pull/12022) | 2026-12-04 | [a86e31b](https://github.com/thunderbird/thunderbird-android/commit/a86e31b8af193ae2dffc55e5f94c0280aa4b3fac) | uplift(beta): feat(appeal): add 3rd donation appeal and k9 support | - | Not released yet | - |
+| [#12022](https://github.com/thunderbird/thunderbird-android/pull/12022) | 2026-12-04 | [a86e31b](https://github.com/thunderbird/thunderbird-android/commit/a86e31b8af193ae2dffc55e5f94c0280aa4b3fac) | uplift(beta): feat(appeal): add 3rd donation appeal and k9 support | - | [THUNDERBIRD_27_0b2](https://github.com/thunderbird/thunderbird-android/releases/tag/THUNDERBIRD_27_0b2) | - |
+| [#12037](https://github.com/thunderbird/thunderbird-android/pull/12037) | 2026-12-07 | [d270076](https://github.com/thunderbird/thunderbird-android/commit/d270076c6abfbbadb8f48b298bf83d487f0b0900) | uplift(beta): fix(message-view): avoid GPU layer when fading in the message body (#12025) | - | [THUNDERBIRD_27_0b2](https://github.com/thunderbird/thunderbird-android/releases/tag/THUNDERBIRD_27_0b2) | - |
+| [#12038](https://github.com/thunderbird/thunderbird-android/pull/12038) | 2026-12-07 | [80ec378](https://github.com/thunderbird/thunderbird-android/commit/80ec37854c0122de839b9fb4c0f06ccd0d389a56) | uplift(beta): fix(notification-settings): crash when account with blank name syncs settings (#12020) | - | [THUNDERBIRD_27_0b2](https://github.com/thunderbird/thunderbird-android/releases/tag/THUNDERBIRD_27_0b2) | - |
 
 <details>
 <summary>Excluded</summary>
 
 | PR | Merged | SHA | Title | Feature Flag | Beta | Release |
 |---|---|---|---|---|---|---|
-| [#12030](https://github.com/thunderbird/thunderbird-android/pull/12030) | 2026-12-04 | [cc4eacb](https://github.com/thunderbird/thunderbird-android/commit/cc4eacb38c26f422d93633eddecb7d94f300eaf2) | feat(appeal): shortens the days for the appeal to 2, for beta branch … | - | Not released yet | - |
+| [#12030](https://github.com/thunderbird/thunderbird-android/pull/12030) | 2026-12-04 | [cc4eacb](https://github.com/thunderbird/thunderbird-android/commit/cc4eacb38c26f422d93633eddecb7d94f300eaf2) | feat(appeal): shortens the days for the appeal to 2, for beta branch … | - | [THUNDERBIRD_27_0b2](https://github.com/thunderbird/thunderbird-android/releases/tag/THUNDERBIRD_27_0b2) | - |
+| [#12040](https://github.com/thunderbird/thunderbird-android/pull/12040) | 2026-12-07 | [851e16a](https://github.com/thunderbird/thunderbird-android/commit/851e16a655815ba85deff7c84132364a90601840) | uplift(beta): fix(test): update funding reminder delay for beta branch 2d limit | - | [THUNDERBIRD_27_0b2](https://github.com/thunderbird/thunderbird-android/releases/tag/THUNDERBIRD_27_0b2) | - |
 
 </details>
 
