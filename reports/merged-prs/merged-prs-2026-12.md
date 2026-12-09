@@ -48,6 +48,9 @@
 | [#12006](https://github.com/thunderbird/thunderbird-android/pull/12006) | 2026-12-07 | [1b8ffe3](https://github.com/thunderbird/thunderbird-android/commit/1b8ffe3babed5bf32ed1adb0b0f6fbdd57d8d96c) | fix: preserve Markdown symlinks during formatting | - | - | - |
 | [#12031](https://github.com/thunderbird/thunderbird-android/pull/12031) | 2026-12-07 | [1cf59e4](https://github.com/thunderbird/thunderbird-android/commit/1cf59e474c705fcebf4d479b55b6cbd75d897fc2) | chore(ci): harden pull_request_target workflows | - | - | - |
 | [#12043](https://github.com/thunderbird/thunderbird-android/pull/12043) | 2026-12-07 | [7741722](https://github.com/thunderbird/thunderbird-android/commit/774172224ae5221200365376c06158129d7560e7) | docs: fix broken ktlint docs link | - | - | - |
+| [#12055](https://github.com/thunderbird/thunderbird-android/pull/12055) | 2026-12-08 | [3bfa3d4](https://github.com/thunderbird/thunderbird-android/commit/3bfa3d448c43651493d8b2d71534f42f116142f3) | chore(deps): bump org.mockito:mockito-core from 5.24.0 to 5.25.0 | - | - | - |
+| [#12057](https://github.com/thunderbird/thunderbird-android/pull/12057) | 2026-12-08 | [e4ca2d5](https://github.com/thunderbird/thunderbird-android/commit/e4ca2d57b7c3d6f0148673a63c020db85ddb5bd5) | chore(deps): bump org.jetbrains.kotlinx:kotlinx-io-core from 0.9.1 to 0.9.3 | - | - | - |
+| [#12050](https://github.com/thunderbird/thunderbird-android/pull/12050) | 2026-12-08 | [90c4acc](https://github.com/thunderbird/thunderbird-android/commit/90c4acceb15c637bd5f77481d7dd643f2418c255) | chore(deps): bump dev.zacsweers.kctfork:core from 0.14.0 to 0.15.0 | - | - | - |
 
 </details>
 
