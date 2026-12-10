@@ -51,6 +51,12 @@
 | [#12055](https://github.com/thunderbird/thunderbird-android/pull/12055) | 2026-12-08 | [3bfa3d4](https://github.com/thunderbird/thunderbird-android/commit/3bfa3d448c43651493d8b2d71534f42f116142f3) | chore(deps): bump org.mockito:mockito-core from 5.24.0 to 5.25.0 | - | - | - |
 | [#12057](https://github.com/thunderbird/thunderbird-android/pull/12057) | 2026-12-08 | [e4ca2d5](https://github.com/thunderbird/thunderbird-android/commit/e4ca2d57b7c3d6f0148673a63c020db85ddb5bd5) | chore(deps): bump org.jetbrains.kotlinx:kotlinx-io-core from 0.9.1 to 0.9.3 | - | - | - |
 | [#12050](https://github.com/thunderbird/thunderbird-android/pull/12050) | 2026-12-08 | [90c4acc](https://github.com/thunderbird/thunderbird-android/commit/90c4acceb15c637bd5f77481d7dd643f2418c255) | chore(deps): bump dev.zacsweers.kctfork:core from 0.14.0 to 0.15.0 | - | - | - |
+| [#12052](https://github.com/thunderbird/thunderbird-android/pull/12052) | 2026-12-09 | [1d10c1a](https://github.com/thunderbird/thunderbird-android/commit/1d10c1ad4b8f5e2cc54e5c5f483bfc3c1991d0a4) | chore(deps): bump ktor from 3.6.1 to 3.6.2 | - | - | - |
+| [#11971](https://github.com/thunderbird/thunderbird-android/pull/11971) | 2026-12-09 | [021c16c](https://github.com/thunderbird/thunderbird-android/commit/021c16ce7113e71b2954730e57649c38c1b059b0) | chore(l10n): translation sync cutover | - | - | - |
+| [#12034](https://github.com/thunderbird/thunderbird-android/pull/12034) | 2026-12-09 | [427d154](https://github.com/thunderbird/thunderbird-android/commit/427d154d6af7408c8e052ec9fca6da08fce5da34) | refactor(log): remove legacy log | - | - | - |
+| [#12044](https://github.com/thunderbird/thunderbird-android/pull/12044) | 2026-12-09 | [3324cf6](https://github.com/thunderbird/thunderbird-android/commit/3324cf6846cef7e7fc3dd068c50555e6334aabc5) | fix(build): stage Markdown symlink copies without source metadata | - | - | - |
+| [#12046](https://github.com/thunderbird/thunderbird-android/pull/12046) | 2026-12-09 | [9160b9a](https://github.com/thunderbird/thunderbird-android/commit/9160b9a4fa67ed5ae6629c734612272c50222621) | chore(build): enable ktlint no-unused-imports rule | - | - | - |
+| [#12078](https://github.com/thunderbird/thunderbird-android/pull/12078) | 2026-12-09 | [9368fc2](https://github.com/thunderbird/thunderbird-android/commit/9368fc26317eacf8701fb2fbd30328957cfaf90c) | fix: remove unused imports | - | - | - |
 
 </details>
 
