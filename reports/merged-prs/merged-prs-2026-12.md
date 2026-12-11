@@ -57,6 +57,9 @@
 | [#12044](https://github.com/thunderbird/thunderbird-android/pull/12044) | 2026-12-09 | [3324cf6](https://github.com/thunderbird/thunderbird-android/commit/3324cf6846cef7e7fc3dd068c50555e6334aabc5) | fix(build): stage Markdown symlink copies without source metadata | - | - | - |
 | [#12046](https://github.com/thunderbird/thunderbird-android/pull/12046) | 2026-12-09 | [9160b9a](https://github.com/thunderbird/thunderbird-android/commit/9160b9a4fa67ed5ae6629c734612272c50222621) | chore(build): enable ktlint no-unused-imports rule | - | - | - |
 | [#12078](https://github.com/thunderbird/thunderbird-android/pull/12078) | 2026-12-09 | [9368fc2](https://github.com/thunderbird/thunderbird-android/commit/9368fc26317eacf8701fb2fbd30328957cfaf90c) | fix: remove unused imports | - | - | - |
+| [#11947](https://github.com/thunderbird/thunderbird-android/pull/11947) | 2026-12-10 | [fca2e7c](https://github.com/thunderbird/thunderbird-android/commit/fca2e7c60231e07f0788ef907e46b42af8593ef9) | chore(ci): reduce CI burden and improve reliability | - | - | - |
+| [#12110](https://github.com/thunderbird/thunderbird-android/pull/12110) | 2026-12-10 | [9fc399e](https://github.com/thunderbird/thunderbird-android/commit/9fc399e579898a0e02cf6c5115e8156d8567b3bf) | fix(appeal): date calculation for the appeal points to reference | - | - | - |
+| [#12112](https://github.com/thunderbird/thunderbird-android/pull/12112) | 2026-12-11 | [3dbbdab](https://github.com/thunderbird/thunderbird-android/commit/3dbbdabd7792637ede1f992ad30731fb0ca12f99) | fix(ci): get workflow config to zero actionlint errors | - | - | - |
 
 </details>
 
@@ -69,6 +72,7 @@
 | [#12022](https://github.com/thunderbird/thunderbird-android/pull/12022) | 2026-12-04 | [a86e31b](https://github.com/thunderbird/thunderbird-android/commit/a86e31b8af193ae2dffc55e5f94c0280aa4b3fac) | uplift(beta): feat(appeal): add 3rd donation appeal and k9 support | - | [THUNDERBIRD_27_0b2](https://github.com/thunderbird/thunderbird-android/releases/tag/THUNDERBIRD_27_0b2) | - |
 | [#12037](https://github.com/thunderbird/thunderbird-android/pull/12037) | 2026-12-07 | [d270076](https://github.com/thunderbird/thunderbird-android/commit/d270076c6abfbbadb8f48b298bf83d487f0b0900) | uplift(beta): fix(message-view): avoid GPU layer when fading in the message body (#12025) | - | [THUNDERBIRD_27_0b2](https://github.com/thunderbird/thunderbird-android/releases/tag/THUNDERBIRD_27_0b2) | - |
 | [#12038](https://github.com/thunderbird/thunderbird-android/pull/12038) | 2026-12-07 | [80ec378](https://github.com/thunderbird/thunderbird-android/commit/80ec37854c0122de839b9fb4c0f06ccd0d389a56) | uplift(beta): fix(notification-settings): crash when account with blank name syncs settings (#12020) | - | [THUNDERBIRD_27_0b2](https://github.com/thunderbird/thunderbird-android/releases/tag/THUNDERBIRD_27_0b2) | - |
+| [#12074](https://github.com/thunderbird/thunderbird-android/pull/12074) | 2026-12-10 | [e5ed348](https://github.com/thunderbird/thunderbird-android/commit/e5ed348af644d293a5b3d3bc094843d130e9d25b) | uplift(beta): fix: handle missing notification channels (#11908) | - | Not released yet | - |
 
 <details>
 <summary>Excluded</summary>
