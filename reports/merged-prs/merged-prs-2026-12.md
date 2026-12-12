@@ -60,6 +60,8 @@
 | [#11947](https://github.com/thunderbird/thunderbird-android/pull/11947) | 2026-12-10 | [fca2e7c](https://github.com/thunderbird/thunderbird-android/commit/fca2e7c60231e07f0788ef907e46b42af8593ef9) | chore(ci): reduce CI burden and improve reliability | - | - | - |
 | [#12110](https://github.com/thunderbird/thunderbird-android/pull/12110) | 2026-12-10 | [9fc399e](https://github.com/thunderbird/thunderbird-android/commit/9fc399e579898a0e02cf6c5115e8156d8567b3bf) | fix(appeal): date calculation for the appeal points to reference | - | - | - |
 | [#12112](https://github.com/thunderbird/thunderbird-android/pull/12112) | 2026-12-11 | [3dbbdab](https://github.com/thunderbird/thunderbird-android/commit/3dbbdabd7792637ede1f992ad30731fb0ca12f99) | fix(ci): get workflow config to zero actionlint errors | - | - | - |
+| [#11989](https://github.com/thunderbird/thunderbird-android/pull/11989) | 2026-12-11 | [0ca1003](https://github.com/thunderbird/thunderbird-android/commit/0ca10033868df9df041106c93fea3e1da16824bc) | chore(deps): bump pyyaml from 6.0.3 to 6.0.4 in /scripts | - | - | - |
+| [#12053](https://github.com/thunderbird/thunderbird-android/pull/12053) | 2026-12-11 | [d34ab0e](https://github.com/thunderbird/thunderbird-android/commit/d34ab0e87ed6fc1b64f581f40a308e9657e02706) | chore(deps): bump dev.detekt from 2.0.0-alpha.6 to 2.0.0-alpha.7 | - | - | - |
 
 </details>
 
