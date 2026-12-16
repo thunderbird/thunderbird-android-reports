@@ -16,6 +16,8 @@
 | [#11882](https://github.com/thunderbird/thunderbird-android/pull/11882) | 2026-12-03 | [4751dac](https://github.com/thunderbird/thunderbird-android/commit/4751dacb88394fa9a08934a40a6e66032efe9283) | fix(message-composer): consider signature when determining auto message format | - | - | - |
 | [#12027](https://github.com/thunderbird/thunderbird-android/pull/12027) | 2026-12-04 | [9b994e3](https://github.com/thunderbird/thunderbird-android/commit/9b994e30d7b598214e5f5a96880f61d7c18c2580) | fix(account-setup): reject empty account names | - | - | - |
 | [#12015](https://github.com/thunderbird/thunderbird-android/pull/12015) | 2026-12-07 | [152f695](https://github.com/thunderbird/thunderbird-android/commit/152f695c76189fa80d24a3fb3900b4bb8f3097c8) | refactor: Extract nested factory implementations into top-level classes | - | - | - |
+| [#12138](https://github.com/thunderbird/thunderbird-android/pull/12138) | 2026-12-15 | [9c0cb91](https://github.com/thunderbird/thunderbird-android/commit/9c0cb9107f6eb8473ec624038b4d4263e61e28cb) | fix(message-list): stay in the current folder after list display settings change | - | - | - |
+| [#12139](https://github.com/thunderbird/thunderbird-android/pull/12139) | 2026-12-15 | [c52f833](https://github.com/thunderbird/thunderbird-android/commit/c52f83303d8f298f2b5dfe660d7d248e633ea503) | fix(message-list): keep split view display mode after opening a draft | - | - | - |
 
 ### Review
 
@@ -63,6 +65,8 @@
 | [#11989](https://github.com/thunderbird/thunderbird-android/pull/11989) | 2026-12-11 | [0ca1003](https://github.com/thunderbird/thunderbird-android/commit/0ca10033868df9df041106c93fea3e1da16824bc) | chore(deps): bump pyyaml from 6.0.3 to 6.0.4 in /scripts | - | - | - |
 | [#12053](https://github.com/thunderbird/thunderbird-android/pull/12053) | 2026-12-11 | [d34ab0e](https://github.com/thunderbird/thunderbird-android/commit/d34ab0e87ed6fc1b64f581f40a308e9657e02706) | chore(deps): bump dev.detekt from 2.0.0-alpha.6 to 2.0.0-alpha.7 | - | - | - |
 | [#12119](https://github.com/thunderbird/thunderbird-android/pull/12119) | 2026-12-14 | [c456880](https://github.com/thunderbird/thunderbird-android/commit/c456880c3470768531603958badc5c63895897f3) | fix(test): adds clarity to funding reminder tests | - | - | - |
+| [#12148](https://github.com/thunderbird/thunderbird-android/pull/12148) | 2026-12-15 | [f44d6f5](https://github.com/thunderbird/thunderbird-android/commit/f44d6f52e8b2e9ca31d86c9a5263192c0db7c7f3) | chore(deps): bump com.google.devtools.ksp from 2.3.14 to 2.3.15 | - | - | - |
+| [#12151](https://github.com/thunderbird/thunderbird-android/pull/12151) | 2026-12-15 | [33f4519](https://github.com/thunderbird/thunderbird-android/commit/33f4519948550356cc0dae00cfedcf3f182f59e7) | chore(deps): bump org.apache.httpcomponents.client5:httpclient5 from 5.6.5 to 5.6.6 | - | - | - |
 
 </details>
 
