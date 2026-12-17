@@ -67,6 +67,8 @@
 | [#12119](https://github.com/thunderbird/thunderbird-android/pull/12119) | 2026-12-14 | [c456880](https://github.com/thunderbird/thunderbird-android/commit/c456880c3470768531603958badc5c63895897f3) | fix(test): adds clarity to funding reminder tests | - | - | - |
 | [#12148](https://github.com/thunderbird/thunderbird-android/pull/12148) | 2026-12-15 | [f44d6f5](https://github.com/thunderbird/thunderbird-android/commit/f44d6f52e8b2e9ca31d86c9a5263192c0db7c7f3) | chore(deps): bump com.google.devtools.ksp from 2.3.14 to 2.3.15 | - | - | - |
 | [#12151](https://github.com/thunderbird/thunderbird-android/pull/12151) | 2026-12-15 | [33f4519](https://github.com/thunderbird/thunderbird-android/commit/33f4519948550356cc0dae00cfedcf3f182f59e7) | chore(deps): bump org.apache.httpcomponents.client5:httpclient5 from 5.6.5 to 5.6.6 | - | - | - |
+| [#12077](https://github.com/thunderbird/thunderbird-android/pull/12077) | 2026-12-16 | [ecdbd3d](https://github.com/thunderbird/thunderbird-android/commit/ecdbd3dc5676150ebcf41993a6f92a34b0fbe45b) | docs: document merge-commit cherry-picking for uplifts | - | - | - |
+| [#12115](https://github.com/thunderbird/thunderbird-android/pull/12115) | 2026-12-17 | [e22ff4c](https://github.com/thunderbird/thunderbird-android/commit/e22ff4c6b75759ea959b4cfa05e2fc32187bc92c) | chore(ci): run actionlint with shellcheck on pull requests | - | - | - |
 
 </details>
 
