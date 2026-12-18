@@ -69,6 +69,9 @@
 | [#12151](https://github.com/thunderbird/thunderbird-android/pull/12151) | 2026-12-15 | [33f4519](https://github.com/thunderbird/thunderbird-android/commit/33f4519948550356cc0dae00cfedcf3f182f59e7) | chore(deps): bump org.apache.httpcomponents.client5:httpclient5 from 5.6.5 to 5.6.6 | - | - | - |
 | [#12077](https://github.com/thunderbird/thunderbird-android/pull/12077) | 2026-12-16 | [ecdbd3d](https://github.com/thunderbird/thunderbird-android/commit/ecdbd3dc5676150ebcf41993a6f92a34b0fbe45b) | docs: document merge-commit cherry-picking for uplifts | - | - | - |
 | [#12115](https://github.com/thunderbird/thunderbird-android/pull/12115) | 2026-12-17 | [e22ff4c](https://github.com/thunderbird/thunderbird-android/commit/e22ff4c6b75759ea959b4cfa05e2fc32187bc92c) | chore(ci): run actionlint with shellcheck on pull requests | - | - | - |
+| [#11959](https://github.com/thunderbird/thunderbird-android/pull/11959) | 2026-12-17 | [94ba9da](https://github.com/thunderbird/thunderbird-android/commit/94ba9da628292789536c0830598d1441204047c6) | chore(deps): bump io.github.vinceglb:filekit-core from 0.17.0 to 0.17.1 | - | - | - |
+| [#12145](https://github.com/thunderbird/thunderbird-android/pull/12145) | 2026-12-17 | [67ad980](https://github.com/thunderbird/thunderbird-android/commit/67ad980c6f799262dec7deeaae5fc89acfd76d5c) | chore(deps): bump mime4j from 0.8.15 to 0.8.16 | - | - | - |
+| [#12149](https://github.com/thunderbird/thunderbird-android/pull/12149) | 2026-12-18 | [ac6fee2](https://github.com/thunderbird/thunderbird-android/commit/ac6fee2ad83642008491e2db964b3e482baae805) | chore(deps): bump kotlinBom from 2.4.21 to 2.5.0 | - | - | - |
 
 </details>
 
