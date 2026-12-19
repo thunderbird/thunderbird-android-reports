@@ -18,6 +18,13 @@
 | [#12015](https://github.com/thunderbird/thunderbird-android/pull/12015) | 2026-12-07 | [152f695](https://github.com/thunderbird/thunderbird-android/commit/152f695c76189fa80d24a3fb3900b4bb8f3097c8) | refactor: Extract nested factory implementations into top-level classes | - | - | - |
 | [#12138](https://github.com/thunderbird/thunderbird-android/pull/12138) | 2026-12-15 | [9c0cb91](https://github.com/thunderbird/thunderbird-android/commit/9c0cb9107f6eb8473ec624038b4d4263e61e28cb) | fix(message-list): stay in the current folder after list display settings change | - | - | - |
 | [#12139](https://github.com/thunderbird/thunderbird-android/pull/12139) | 2026-12-15 | [c52f833](https://github.com/thunderbird/thunderbird-android/commit/c52f83303d8f298f2b5dfe660d7d248e633ea503) | fix(message-list): keep split view display mode after opening a draft | - | - | - |
+| [#12108](https://github.com/thunderbird/thunderbird-android/pull/12108) | 2026-12-18 | [5023927](https://github.com/thunderbird/thunderbird-android/commit/5023927c470d32b20906766e5b7115347169525d) | refactor: folder id migration | - | - | - |
+| [#12168](https://github.com/thunderbird/thunderbird-android/pull/12168) | 2026-12-18 | [2ac0c3c](https://github.com/thunderbird/thunderbird-android/commit/2ac0c3c89c8980cb64266c53cf7630603850a40f) | fix(feature-flag): disable the remote feature flag catalog | - | - | - |
+| [#12141](https://github.com/thunderbird/thunderbird-android/pull/12141) | 2026-12-18 | [3f7f436](https://github.com/thunderbird/thunderbird-android/commit/3f7f4368b8671440eaf108895d94f4abdf458704) | fix(message-view): ignore reader hotkeys while loading | - | - | - |
+| [#12162](https://github.com/thunderbird/thunderbird-android/pull/12162) | 2026-12-18 | [67b75a5](https://github.com/thunderbird/thunderbird-android/commit/67b75a5dffc7e110bdebcbbfa52803164e55c968) | fix(widget): support dark mode in message list widget | - | - | - |
+| [#12136](https://github.com/thunderbird/thunderbird-android/pull/12136) | 2026-12-18 | [758ff29](https://github.com/thunderbird/thunderbird-android/commit/758ff2917d60b30b140a818efcf427d41d79658f) | refactor: message id migration | - | - | - |
+| [#12140](https://github.com/thunderbird/thunderbird-android/pull/12140) | 2026-12-18 | [9fc2e49](https://github.com/thunderbird/thunderbird-android/commit/9fc2e498896de744b54222baab01fbb50c949ed4) | fix(message-list): keep the current account when showing a unified folder | - | - | - |
+| [#12157](https://github.com/thunderbird/thunderbird-android/pull/12157) | 2026-12-18 | [fb74f01](https://github.com/thunderbird/thunderbird-android/commit/fb74f0127de26d34b8ce0ea5897ed500ec32c389) | feat: unified folder inclusion | - | - | - |
 
 ### Review
 
@@ -72,6 +79,8 @@
 | [#11959](https://github.com/thunderbird/thunderbird-android/pull/11959) | 2026-12-17 | [94ba9da](https://github.com/thunderbird/thunderbird-android/commit/94ba9da628292789536c0830598d1441204047c6) | chore(deps): bump io.github.vinceglb:filekit-core from 0.17.0 to 0.17.1 | - | - | - |
 | [#12145](https://github.com/thunderbird/thunderbird-android/pull/12145) | 2026-12-17 | [67ad980](https://github.com/thunderbird/thunderbird-android/commit/67ad980c6f799262dec7deeaae5fc89acfd76d5c) | chore(deps): bump mime4j from 0.8.15 to 0.8.16 | - | - | - |
 | [#12149](https://github.com/thunderbird/thunderbird-android/pull/12149) | 2026-12-18 | [ac6fee2](https://github.com/thunderbird/thunderbird-android/commit/ac6fee2ad83642008491e2db964b3e482baae805) | chore(deps): bump kotlinBom from 2.4.21 to 2.5.0 | - | - | - |
+| [#12150](https://github.com/thunderbird/thunderbird-android/pull/12150) | 2026-12-18 | [a655a16](https://github.com/thunderbird/thunderbird-android/commit/a655a169fe85209d041cd9c66124f1d4f3dc3997) | chore(deps): bump dev.zacsweers.kctfork:core from 0.15.0 to 0.16.0 | - | - | - |
+| [#12161](https://github.com/thunderbird/thunderbird-android/pull/12161) | 2026-12-18 | [db2886a](https://github.com/thunderbird/thunderbird-android/commit/db2886a29b192ef869b36b5c43f8259a943f3ba5) | fix(ci): download all dependencies in main cache job | - | - | - |
 
 </details>
 
